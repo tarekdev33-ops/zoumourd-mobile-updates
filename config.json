@@ -1,8 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
+  "revision": 3,
   "serverTime": 0,
-  "announcements": [],
+  "announcements": [
+    {
+      "id": "4452b83b-7b77-44ea-b63b-d40366a7613a",
+      "title": "زمرد",
+      "body": "زمود",
+      "imagePath": "public-assets/34a4c852-08e4-4310-b184-c6b3eb4cb7a5/image.webp",
+      "startsAt": 1796112884887,
+      "endsAt": 1796717684887
+    }
+  ],
   "appearance": {
     "enabled": true,
     "mode": "color",
