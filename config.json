@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 4,
+  "revision": 5,
   "serverTime": 0,
   "announcements": [
     {
@@ -14,10 +14,10 @@
   ],
   "appearance": {
     "enabled": true,
-    "mode": "color",
+    "mode": "image",
     "target": "both",
     "color": "#00FF00",
-    "imagePath": "",
+    "imagePath": "public-assets/9575d4f3-a385-47db-bfe6-35f5c7e0f3f0/image.webp",
     "startsAt": 1796112690786,
     "endsAt": 1796199090786
   }
