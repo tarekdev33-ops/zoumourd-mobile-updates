@@ -1,7 +1,15 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "serverTime": 0,
   "announcements": [],
-  "appearance": null
+  "appearance": {
+    "enabled": true,
+    "mode": "color",
+    "target": "both",
+    "color": "#00FF00",
+    "imagePath": "",
+    "startsAt": 1796112690786,
+    "endsAt": 1796199090786
+  }
 }
