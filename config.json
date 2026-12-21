@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 7,
+  "revision": 8,
   "serverTime": 0,
   "announcements": [
     {
-      "id": "qa_zoumourd_1",
+      "id": "qa_zoumourd_2",
       "startsAt": 1797843600000,
       "endsAt": 1798448400000,
       "title": "اختبار zoumourd",
-      "body": "قناة الاختبار المعزولة 1",
+      "body": "قناة الاختبار المعزولة 2",
       "imagePath": "public-assets/qa_20261221/image.webp",
       "dashboard": {
         "role": "all",
@@ -18,11 +18,11 @@
         "texts": {
           "ar": {
             "title": "اختبار zoumourd",
-            "body": "قناة الاختبار المعزولة 1"
+            "body": "قناة الاختبار المعزولة 2"
           },
           "en": {
             "title": "QA zoumourd",
-            "body": "Isolated test channel 1"
+            "body": "Isolated test channel 2"
           }
         },
         "minVersion": "0.1.0",
@@ -56,22 +56,24 @@
   ],
   "appearance": {
     "enabled": true,
-    "mode": "color",
+    "mode": "image",
     "target": "both",
     "color": "#b68b32",
-    "imagePath": "",
+    "imagePath": "public-assets/qa_20261221/image.webp",
     "startsAt": 1797843600000,
     "endsAt": 1798448400000,
     "dashboard": {
       "start": "2026-12-21T09:00:00.000Z",
       "end": "2026-12-28T09:00:00.000Z",
       "role": "all",
-      "brandMode": "color",
+      "brandMode": "image",
       "brandTarget": "both",
       "color": "#b68b32",
       "textColor": "#607b91",
-      "decoration": "gift",
-      "motion": true
+      "decoration": "crescent",
+      "motion": true,
+      "iconImageUrl": "https://raw.githubusercontent.com/tarekdev33-ops/zoumourd-mobile-updates/main/public-assets/qa_20261221/image.webp",
+      "nameImageUrl": "https://raw.githubusercontent.com/tarekdev33-ops/zoumourd-mobile-updates/main/public-assets/qa_20261221/image.webp"
     }
   },
   "product": "zoumourd",
