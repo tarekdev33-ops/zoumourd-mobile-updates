@@ -1,24 +1,47 @@
 {
   "schemaVersion": 1,
-  "revision": 5,
+  "revision": 6,
   "serverTime": 0,
   "announcements": [
     {
       "id": "4452b83b-7b77-44ea-b63b-d40366a7613a",
+      "startsAt": 1796112884887,
+      "endsAt": 1796717684887,
       "title": "زمرد",
       "body": "زمود",
       "imagePath": "public-assets/34a4c852-08e4-4310-b184-c6b3eb4cb7a5/image.webp",
-      "startsAt": 1796112884887,
-      "endsAt": 1796717684887
+      "dashboard": {
+        "role": "all",
+        "texts": {
+          "ar": {
+            "title": "زمرد",
+            "body": "زمود"
+          }
+        }
+      }
     }
   ],
   "appearance": {
     "enabled": true,
     "mode": "image",
     "target": "both",
-    "color": "#00FF00",
+    "color": "#f4bd63",
     "imagePath": "public-assets/9575d4f3-a385-47db-bfe6-35f5c7e0f3f0/image.webp",
-    "startsAt": 1796112690786,
-    "endsAt": 1796199090786
-  }
+    "startsAt": 1797838080000,
+    "endsAt": 1798442940000,
+    "dashboard": {
+      "start": "2026-12-21T07:28:00.000Z",
+      "end": "2026-12-28T07:29:00.000Z",
+      "role": "all",
+      "color": "#f4bd63",
+      "textColor": "#edf2f7",
+      "iconImageUrl": "https://raw.githubusercontent.com/tarekdev33-ops/zoumourd-mobile-updates/main/public-assets/9575d4f3-a385-47db-bfe6-35f5c7e0f3f0/image.webp",
+      "nameImageUrl": "https://raw.githubusercontent.com/tarekdev33-ops/zoumourd-mobile-updates/main/public-assets/9575d4f3-a385-47db-bfe6-35f5c7e0f3f0/image.webp",
+      "brandMode": "image",
+      "brandTarget": "both",
+      "decoration": "none",
+      "motion": true
+    }
+  },
+  "product": "zoumourd"
 }
