@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 8,
+  "revision": 9,
   "serverTime": 0,
   "announcements": [
     {
@@ -12,22 +12,22 @@
       "imagePath": "public-assets/qa_20261221/image.webp",
       "dashboard": {
         "role": "all",
-        "priority": 8,
+        "priority": 9,
         "popup": true,
-        "repeatDays": 1,
         "texts": {
           "ar": {
             "title": "اختبار zoumourd",
             "body": "قناة الاختبار المعزولة 2"
           },
           "en": {
-            "title": "QA zoumourd",
+            "title": "zoumourd QA • revision 9",
             "body": "Isolated test channel 2"
           }
         },
+        "url": "https://github.com/tarekdev33-ops/zoumourd-mobile-updates",
         "minVersion": "0.1.0",
         "maxVersion": "9.9.9",
-        "url": "https://github.com/tarekdev33-ops/zoumourd-mobile-updates"
+        "repeatDays": 1
       }
     },
     {
@@ -65,15 +65,15 @@
     "dashboard": {
       "start": "2026-12-21T09:00:00.000Z",
       "end": "2026-12-28T09:00:00.000Z",
-      "role": "all",
       "brandMode": "image",
       "brandTarget": "both",
       "color": "#b68b32",
       "textColor": "#607b91",
+      "iconImageUrl": "https://raw.githubusercontent.com/tarekdev33-ops/zoumourd-mobile-updates/qa/mp-integration-20261221/public-assets/qa_20261221/image.webp",
+      "nameImageUrl": "https://raw.githubusercontent.com/tarekdev33-ops/zoumourd-mobile-updates/qa/mp-integration-20261221/public-assets/qa_20261221/image.webp",
+      "role": "all",
       "decoration": "crescent",
-      "motion": true,
-      "iconImageUrl": "https://raw.githubusercontent.com/tarekdev33-ops/zoumourd-mobile-updates/main/public-assets/qa_20261221/image.webp",
-      "nameImageUrl": "https://raw.githubusercontent.com/tarekdev33-ops/zoumourd-mobile-updates/main/public-assets/qa_20261221/image.webp"
+      "motion": true
     }
   },
   "product": "zoumourd",
