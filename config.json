@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 11,
+  "revision": 12,
   "serverTime": 0,
   "announcements": [
     {
@@ -20,7 +20,7 @@
             "body": "قناة الاختبار المعزولة 2"
           },
           "en": {
-            "title": "zoumourd QA • revision 11",
+            "title": "zoumourd QA • revision 12",
             "body": "Isolated test channel 2"
           }
         },
