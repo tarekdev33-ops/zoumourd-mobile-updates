@@ -1,5 +1,26 @@
 {
   "schema": 1,
-  "revision": 0,
-  "templates": []
+  "revision": 1,
+  "product": "zoumourd",
+  "protocolVersion": 1,
+  "templates": [
+    {
+      "schema": 1,
+      "id": "qa_zoumourd_receipt",
+      "name": "QA zoumourd 1",
+      "kind": "receipt",
+      "paper": "a4",
+      "columns": [
+        "total",
+        "price",
+        "quantity",
+        "unit",
+        "name",
+        "code"
+      ],
+      "path": "assets/print-templates/qa_zoumourd_1.json",
+      "sha256": "d8b7e7cac64baf5db82c51da0d43af3e178aa122b93c04bd2921fbc20ec23444",
+      "updatedAt": "2026-12-21T09:28:01.629Z"
+    }
+  ]
 }

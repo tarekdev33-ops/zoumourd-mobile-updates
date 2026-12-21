@@ -1,21 +1,54 @@
 {
   "schemaVersion": 1,
-  "revision": 6,
+  "revision": 7,
   "serverTime": 0,
   "announcements": [
     {
-      "id": "4452b83b-7b77-44ea-b63b-d40366a7613a",
-      "startsAt": 1796112884887,
-      "endsAt": 1796717684887,
-      "title": "زمرد",
-      "body": "زمود",
-      "imagePath": "public-assets/34a4c852-08e4-4310-b184-c6b3eb4cb7a5/image.webp",
+      "id": "qa_zoumourd_1",
+      "startsAt": 1797843600000,
+      "endsAt": 1798448400000,
+      "title": "اختبار zoumourd",
+      "body": "قناة الاختبار المعزولة 1",
+      "imagePath": "public-assets/qa_20261221/image.webp",
       "dashboard": {
         "role": "all",
+        "priority": 8,
+        "popup": true,
+        "repeatDays": 1,
         "texts": {
           "ar": {
-            "title": "زمرد",
-            "body": "زمود"
+            "title": "اختبار zoumourd",
+            "body": "قناة الاختبار المعزولة 1"
+          },
+          "en": {
+            "title": "QA zoumourd",
+            "body": "Isolated test channel 1"
+          }
+        },
+        "minVersion": "0.1.0",
+        "maxVersion": "9.9.9",
+        "url": "https://github.com/tarekdev33-ops/zoumourd-mobile-updates"
+      }
+    },
+    {
+      "id": "next_zoumourd",
+      "startsAt": 1798156800000,
+      "endsAt": 1798448400000,
+      "title": "اختبار",
+      "body": "اختبار مجدول",
+      "imagePath": "",
+      "dashboard": {
+        "role": "terminal",
+        "priority": 2,
+        "popup": false,
+        "texts": {
+          "ar": {
+            "title": "اختبار",
+            "body": "اختبار مجدول"
+          },
+          "en": {
+            "title": "Test",
+            "body": "Scheduled campaign"
           }
         }
       }
@@ -23,25 +56,24 @@
   ],
   "appearance": {
     "enabled": true,
-    "mode": "image",
+    "mode": "color",
     "target": "both",
-    "color": "#f4bd63",
-    "imagePath": "public-assets/9575d4f3-a385-47db-bfe6-35f5c7e0f3f0/image.webp",
-    "startsAt": 1797838080000,
-    "endsAt": 1798442940000,
+    "color": "#b68b32",
+    "imagePath": "",
+    "startsAt": 1797843600000,
+    "endsAt": 1798448400000,
     "dashboard": {
-      "start": "2026-12-21T07:28:00.000Z",
-      "end": "2026-12-28T07:29:00.000Z",
+      "start": "2026-12-21T09:00:00.000Z",
+      "end": "2026-12-28T09:00:00.000Z",
       "role": "all",
-      "color": "#f4bd63",
-      "textColor": "#edf2f7",
-      "iconImageUrl": "https://raw.githubusercontent.com/tarekdev33-ops/zoumourd-mobile-updates/main/public-assets/9575d4f3-a385-47db-bfe6-35f5c7e0f3f0/image.webp",
-      "nameImageUrl": "https://raw.githubusercontent.com/tarekdev33-ops/zoumourd-mobile-updates/main/public-assets/9575d4f3-a385-47db-bfe6-35f5c7e0f3f0/image.webp",
-      "brandMode": "image",
+      "brandMode": "color",
       "brandTarget": "both",
-      "decoration": "none",
+      "color": "#b68b32",
+      "textColor": "#607b91",
+      "decoration": "gift",
       "motion": true
     }
   },
-  "product": "zoumourd"
+  "product": "zoumourd",
+  "protocolVersion": 1
 }
