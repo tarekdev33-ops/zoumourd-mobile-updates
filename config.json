@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 6,
+  "revision": 7,
   "serverTime": 0,
   "announcements": [
     {
@@ -19,6 +19,25 @@
           }
         }
       }
+    },
+    {
+      "id": "notice_f01c7538-4301-441f-9ec1-6f45d67c8494",
+      "startsAt": 1798040580000,
+      "endsAt": 1798645440000,
+      "title": "ميتا بلس",
+      "body": "Meta plus ",
+      "imagePath": "",
+      "dashboard": {
+        "role": "all",
+        "priority": 0,
+        "popup": true,
+        "texts": {
+          "ar": {
+            "title": "ميتا بلس",
+            "body": "Meta plus "
+          }
+        }
+      }
     }
   ],
   "appearance": {
@@ -32,16 +51,17 @@
     "dashboard": {
       "start": "2026-12-21T07:28:00.000Z",
       "end": "2026-12-28T07:29:00.000Z",
-      "role": "all",
+      "brandMode": "image",
+      "brandTarget": "both",
       "color": "#f4bd63",
       "textColor": "#edf2f7",
       "iconImageUrl": "https://raw.githubusercontent.com/tarekdev33-ops/zoumourd-mobile-updates/main/public-assets/9575d4f3-a385-47db-bfe6-35f5c7e0f3f0/image.webp",
       "nameImageUrl": "https://raw.githubusercontent.com/tarekdev33-ops/zoumourd-mobile-updates/main/public-assets/9575d4f3-a385-47db-bfe6-35f5c7e0f3f0/image.webp",
-      "brandMode": "image",
-      "brandTarget": "both",
+      "role": "all",
       "decoration": "none",
       "motion": true
     }
   },
-  "product": "zoumourd"
+  "product": "zoumourd",
+  "protocolVersion": 1
 }
